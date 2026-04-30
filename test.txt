@@ -1,2 +1,20 @@
-Hello
-New
+const math = require('./mathUtils');
+
+// Intentional Error 1: function name typo
+const result1 = math.ad(5, 3);
+
+// Intentional Error 2: missing argument
+const result2 = math.subtract(10);
+
+// Intentional Error 3: undefined variable
+const result3 = math.multiply(x, 2);
+
+// Intentional Error 4: syntax error
+if (result1 > 5 {
+  console.log("Greater than 5");
+}
+
+// Intentional Error 5: wrong export usage
+math.divide(10, 2);
+
+console.log(result1, result2, result3);
