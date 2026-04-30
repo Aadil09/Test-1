@@ -3,6 +3,7 @@ function renderUserProfile(userInput, userScript, sourceData) {
     
     // 11. XSS: Unsafe innerHTML Assignment
     element.innerHTML = userInput;
+    console.log("a")
     
     // 12. XSS: eval() Usage
     eval(userScript);
